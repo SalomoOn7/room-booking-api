@@ -53,7 +53,7 @@ const roomSchema = new Schema<IRoom>(
         },
         isActive: {
             type: Boolean,
-            required: true
+            default: true
         },
     },
     { timestamps: true },
